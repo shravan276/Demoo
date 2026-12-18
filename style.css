@@ -9,3 +9,16 @@ h1{
     text-align: center;
     margin-bottom: 1rem;
 }
+
+h2{
+    font-size: 1.5rem;
+    color: #555;
+    text-align: center;
+    margin-bottom: 0.75rem;
+}
+h3{
+    font-size: 1.2rem;
+    color: #777;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
